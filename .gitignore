@@ -1,0 +1,21 @@
+# Credentials — never commit
+.env
+
+CLAUDE.md
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Generated data (large files, reproducible from the pipeline)
+data/raw/
+data/cache/
+
+# IDE
+.vscode/
+.idea/
